@@ -18,7 +18,8 @@
     "classes": [
       "WhatsApp-svg",
       "chat-bubble",
-      "title"
+      "title",
+      "whatsapp"
     ],
     "ids": null
   }
