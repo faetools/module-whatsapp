@@ -1,0 +1,25 @@
+{
+  "htmlElements": {
+    "tags": [
+      "a",
+      "article",
+      "div",
+      "h1",
+      "header",
+      "html",
+      "img",
+      "link",
+      "meta",
+      "p",
+      "picture",
+      "script",
+      "title"
+    ],
+    "classes": [
+      "WhatsApp-svg",
+      "chat-bubble",
+      "title"
+    ],
+    "ids": null
+  }
+}

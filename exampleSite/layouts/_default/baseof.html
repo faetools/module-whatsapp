@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "en" }}">
+<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+<meta charset="utf-8">
+{{- if or .Description .Site.Params.description }}
+<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+{{- end }}
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{{ partial "head/css" . }}
+
+
+<header>
+  {{ if not (gt (len .Site.Menus) 1) }}
+    <a href="{{ .Site.BaseURL }}" class="title">{{ .Site.Title }}</a>
+  {{ end }}
+  {{ range $menu, $items := .Site.Menus }}
+    <nav>
+    {{ range $items }}
+      <a href="{{ .URL }}">{{ .Name }}</a>
+    {{ end }}
+    </nav>
+  {{ end }}
+</header>
+
+{{- block "main" . }}{{- end }}
+
+</html>

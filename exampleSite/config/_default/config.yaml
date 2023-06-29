@@ -1,0 +1,6 @@
+title: Example WhatsApp Site
+module:
+  imports:
+    - path: github.com/faetools/module-whatsapp
+build:
+  writeStats: true

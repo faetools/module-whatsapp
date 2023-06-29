@@ -1,0 +1,22 @@
+<!--
+	This partial links to all available icons.
+-->
+{{ with partialCached "img/icons" site site }}
+	{{ range . }}
+		{{ $dim := "" }}
+		{{ if ne "svg" .MediaType.SubType }}
+			{{ $dim = print .Height "x" .Width }}
+		{{ end }}
+		<link
+			rel="icon" type="{{ print .MediaType }}"
+			href="{{ .RelPermalink }}"
+			{{- with $dim }} sizes="{{ . }}"{{ end }}/>
+		<link
+			rel="apple-touch-icon" href="{{ .RelPermalink }}"
+			{{- with $dim }} sizes="{{ . }}"{{ end }}/>
+
+		{{ if eq $dim "270x270" }}
+			<meta name="msapplication-TileImage" content="{{ .RelPermalink }}">
+		{{ end }}
+	{{ end }}
+{{ end }}
