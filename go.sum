@@ -1,5 +1,5 @@
 github.com/faetools/module-css-bundler v0.0.0-20230606175857-db8e9ecb90ee h1:p1wSR9x9W74+gsDhM/fWfCHQOsduSk+Qj/sXZ9rHrKc=
 github.com/faetools/module-css-bundler v0.0.0-20230606175857-db8e9ecb90ee/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
-github.com/faetools/module-images v0.0.0-20230719222945-aaf81654636c h1:qcMUswc3jrkbI0SoSgA9cH9uHh1k71c0bk4MDYzWkTg=
-github.com/faetools/module-images v0.0.0-20230719222945-aaf81654636c/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
+github.com/faetools/module-images v0.0.0-20230720172917-f21c5572eced h1:7GHzdmKNoHE0zdh9YHYom2Y6uv0xTqtBwdZLKW2vVpI=
+github.com/faetools/module-images v0.0.0-20230720172917-f21c5572eced/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-render-link v0.0.0-20230605223341-82ca17395a44/go.mod h1:rZVU3qp8+naEQmn2fka6ZESfjvpjc/y4OHMbJ27q+A8=

@@ -65,9 +65,11 @@
 
 	{{ range $types }}
 		{{/* Add compressed image in the given format. */}}
-		{{ $imgs = $imgs | append (partial "img/compress-cached"
-			(merge $params (dict "Format" .))
-		) }}
+		{{ with partial "img/compress-cached" (merge $params (dict "Format" .)) }}
+			{{ $imgs = $imgs | append . }}
+		{{ else }}
+			{{ errorf "img/sources: could not compress image %q to %q" $img $tp }}
+		{{ end }}
 	{{ end }}
 {{ end }}
 
