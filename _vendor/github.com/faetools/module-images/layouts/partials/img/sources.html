@@ -20,12 +20,14 @@
 {{ $in := dict }}
 
 {{/* Parse input type */}}
-{{ $inputType := printf "%T" . }}
-{{ if eq $inputType "*resources.resourceAdapter" }}{{/* default, input is image */}}
-{{ $in = dict "Image" . }}
-{{ else if eq $inputType (printf "%T" dict) }}{{/* input is dictionary */}}
-{{ $in = . }}
-{{ else }}{{ errorf "img/sources: input type %q not supported" $inputType }}{{ end }}
+{{ $inputType := partial "type" . }}
+{{ if eq $inputType "image" }}{{/* default, input is image */}}
+	{{ $in = dict "Image" . }}
+{{ else if eq $inputType "dict" }}{{/* input is dictionary */}}
+	{{ $in = . }}
+{{ else }}
+	{{ errorf "img/sources: input %q of type %q not supported" . $inputType }}
+{{ end }}
 
 {{/* Required Parameters Check */}}
 {{ $img := $in.Image }}
@@ -65,11 +67,9 @@
 
 	{{ range $types }}
 		{{/* Add compressed image in the given format. */}}
-		{{ with partial "img/compress-cached" (merge $params (dict "Format" .)) }}
-			{{ $imgs = $imgs | append . }}
-		{{ else }}
-			{{ errorf "img/sources: could not compress image %q to %q" $img $tp }}
-		{{ end }}
+		{{ $imgs = $imgs | append (partial "img/compress-cached"
+			(merge $params (dict "Format" .))
+		) }}
 	{{ end }}
 {{ end }}
 
