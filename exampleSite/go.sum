@@ -7,6 +7,7 @@ github.com/faetools/module-images v0.0.0-20230721102734-80c5bcc6e7ef/go.mod h1:a
 github.com/faetools/module-images v0.0.0-20230721103336-b684a108b31e/go.mod h1:aH750OxHY+5V1qYnwussr2Md/cCuY5Y2jtOGUa3hLTE=
 github.com/faetools/module-images v0.0.0-20230721104808-6e6eb3a9e0ba/go.mod h1:aH750OxHY+5V1qYnwussr2Md/cCuY5Y2jtOGUa3hLTE=
 github.com/faetools/module-images v0.0.0-20230721110838-857aeba3f782/go.mod h1:r+Ta6lZrYBPdtX4Op+Y1IyDIRg5S2wiqEtfCsKCQcFs=
+github.com/faetools/module-images v0.0.0-20230721125021-8e1397aad103/go.mod h1:r+Ta6lZrYBPdtX4Op+Y1IyDIRg5S2wiqEtfCsKCQcFs=
 github.com/faetools/module-render-link v0.0.0-20230605223341-82ca17395a44/go.mod h1:rZVU3qp8+naEQmn2fka6ZESfjvpjc/y4OHMbJ27q+A8=
 github.com/faetools/module-whatsapp v0.0.0-20230629202912-7b9a672d04cd h1:Kxfr/0RZo0yOlYGdyrYDtYkVsaEPBgyThajRVBDevb0=
 github.com/faetools/module-whatsapp v0.0.0-20230629202912-7b9a672d04cd/go.mod h1:mI66WHLGwr8w+7ObH3lNXg1NGhm4JlIfpS8lOUJPOQE=
