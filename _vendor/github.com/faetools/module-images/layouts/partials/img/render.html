@@ -51,8 +51,15 @@
 {{/* Add user defined class. */}}
 {{- with $in.Class }}{{ $class = print $class " " . }}{{ end -}}
 
+{{- $img := index $imgs 0 -}}
+
+{{/* Check if featherlight is installed. */}}
+{{ $featherlight := resources.GetMatch "/js/{jquery-,}featherlight.js" }}
+{{ if $featherlight }}
+<a href="{{ $img.RelPermalink }}" data-featherlight="image">
+{{ end }}
+
 <picture class="{{ $class }}">
-	{{- $img := index $imgs 0 -}}
 
 	{{/* Start with user defined dimensions. */}}
 	{{- $width  := .Width -}}
@@ -77,4 +84,8 @@
 		{{- with $width }} width="{{ . }}"{{ end -}}
 		{{- with $height }} height="{{ . }}"{{ end -}}
 	>{{ "" -}}
-</picture>{{ "" -}}
+</picture>
+
+{{- if $featherlight -}}
+</a>
+{{- end -}}
