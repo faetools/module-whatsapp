@@ -4,6 +4,7 @@ github.com/faetools/module-css-bundler v0.0.0-20230806160733-3f0ebec196fd/go.mod
 github.com/faetools/module-css-bundler v0.0.0-20230816213753-ba85604b3e24/go.mod h1:8TA5Dubk4LaYDpG/zFQzKNT1zfNcGMsp0URgIih5pes=
 github.com/faetools/module-css-bundler v0.0.0-20230929213230-863263410341/go.mod h1:3Rp3P4jkeOuX7Z1wnIoSEB3ayKI0p9EuFoinKNKD3Jo=
 github.com/faetools/module-css-bundler v0.0.0-20231027154931-f3641bf38408/go.mod h1:buolPLwFB7L8avr+xHuocUxYlw0LJKfLLoT+oXqrBb0=
+github.com/faetools/module-css-bundler v0.0.0-20231031001203-879352a4e6fa/go.mod h1:3Rp3P4jkeOuX7Z1wnIoSEB3ayKI0p9EuFoinKNKD3Jo=
 github.com/faetools/module-images v0.0.0-20230625233127-1eb31de8476a/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230719222945-aaf81654636c/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
 github.com/faetools/module-images v0.0.0-20230720172917-f21c5572eced/go.mod h1:LK+GHIDA/xqiZSGcJUQV8LHF7DCLPyyje9ZG1M0ugUo=
@@ -29,6 +30,7 @@ github.com/faetools/module-images v0.0.0-20230929213549-f77c721b08aa/go.mod h1:1
 github.com/faetools/module-images v0.0.0-20231002175201-a6734bd0ae60/go.mod h1:1iX/25XaUpKyxBk71Xxs13KlebzQV7TNlmjJNOZJ76s=
 github.com/faetools/module-images v0.0.0-20231019174137-a0f435d382b7/go.mod h1:1iX/25XaUpKyxBk71Xxs13KlebzQV7TNlmjJNOZJ76s=
 github.com/faetools/module-images v0.0.0-20231027155353-dec564ddd901/go.mod h1:4IS32Q5F/kjbhDv+Q5dIKpHVJ0aCX/dtZscErQgPpjk=
+github.com/faetools/module-images v0.0.0-20231031001724-ac7b3b63e4a3/go.mod h1:xaAV/rZCBeWBMC7ZlK3QsEmpm9HAuYAe2c+UwcB+5YQ=
 github.com/faetools/module-render-link v0.0.0-20230605223341-82ca17395a44/go.mod h1:rZVU3qp8+naEQmn2fka6ZESfjvpjc/y4OHMbJ27q+A8=
 github.com/faetools/module-whatsapp v0.0.0-20230629202912-7b9a672d04cd h1:Kxfr/0RZo0yOlYGdyrYDtYkVsaEPBgyThajRVBDevb0=
 github.com/faetools/module-whatsapp v0.0.0-20230629202912-7b9a672d04cd/go.mod h1:mI66WHLGwr8w+7ObH3lNXg1NGhm4JlIfpS8lOUJPOQE=
