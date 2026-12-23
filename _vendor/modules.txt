@@ -1,4 +1,4 @@
-# github.com/faetools/module-images v0.0.0-20261222225033-5d664a8635bd
-# github.com/faetools/module-helpers v0.0.0-20261222170624-73cadbde1b92
-# github.com/faetools/module-render-link v0.0.0-20261222170644-37edf6709f19
-# github.com/faetools/module-css-bundler v0.0.0-20261222170746-303a4324716d
+# github.com/faetools/module-images v0.0.0-20261223050948-9964293a9bde
+# github.com/faetools/module-helpers v0.0.0-20261223004846-bb35a09f69ca
+# github.com/faetools/module-render-link v0.0.0-20261223050612-a27657180fad
+# github.com/faetools/module-css-bundler v0.0.0-20261223004833-a284fe8c4561
