@@ -3,6 +3,35 @@
 
 [![Template Reference](https://img.shields.io/badge/reference-templates-blue)](docs/reference.md) ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">A button to chat with you on WhatsApp</h3>
+
+A Hugo module with a chat bubble in the corner of a page. A click opens WhatsApp with a chat with you, and a first message already written if you like, such as which page the visitor is looking at.
+
+## Usage
+
+Import the module in the configuration of the site or module:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-whatsapp
+```
+
+Then put the bubble into the layout of your pages, with your number, country code included:
+
+```go-html-template
+{{ partial "whatsapp/chat-bubble" (dict
+	"Number" "+12025550100"
+	"Text" (printf "Hi! I was just looking at %s and have a question: " .Permalink)
+	"ButtonText" "Ask me"
+) }}
+```
+
+`Text` can be left out, and the button says "Let me help you" without a `ButtonText`.
+
+Its style goes into the bundle of [module-css-bundler](https://github.com/faetools/module-css-bundler), so each page needs `{{ partial "head/css" . }}` in its head.
+
 ## Additional Information
 
 - [**Template Reference**](docs/reference.md): the partials, shortcodes and render hooks, as their contracts document them.
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
