@@ -1,8 +1,8 @@
-github.com/faetools/module-css-bundler v0.0.0-20261231110234-88d1fd9d57f0 h1:pcCf2+S5YCIKKAbQ31bHKmbibwGVl1I3/n8uvGiQQTM=
-github.com/faetools/module-css-bundler v0.0.0-20261231110234-88d1fd9d57f0/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
-github.com/faetools/module-helpers v0.0.0-20261230185943-ccd764f16c3e h1:ggaNEPGH7lWAxRkcjeQvkA+SMkkRKjfNPuKjK9/GlWM=
-github.com/faetools/module-helpers v0.0.0-20261230185943-ccd764f16c3e/go.mod h1:HuAKjWHoPV/mmaapYiPxn3YxJKCdEDtNq7J4DDkru6I=
+github.com/faetools/module-css-bundler v0.0.0-20261231170310-7e53763c1560 h1:XUfyGzpbNUtXLtRN65tkUQGYC9yGhEp3WH+TLeu2Gn8=
+github.com/faetools/module-css-bundler v0.0.0-20261231170310-7e53763c1560/go.mod h1:s9OrrawpPkbr1nt36aj04ws48Bmq49mPayboQZjnyvQ=
+github.com/faetools/module-helpers v0.0.0-20261231170310-ada041601316 h1:YLxXy7bvxurJ2kPNPRfVtOsToPDfIQfh/SAnSjnwU+Q=
+github.com/faetools/module-helpers v0.0.0-20261231170310-ada041601316/go.mod h1:HuAKjWHoPV/mmaapYiPxn3YxJKCdEDtNq7J4DDkru6I=
 github.com/faetools/module-images v0.0.0-20261230230232-2485547a0f63 h1:QC3bJhIJDbWPksSR0lPRWJRXpctQZqThYCK5L1dx47c=
 github.com/faetools/module-images v0.0.0-20261230230232-2485547a0f63/go.mod h1:LXPZRdwF+CqFq5ukamolTeiJYkLYhX9igTZuNterULo=
-github.com/faetools/module-render-link v0.0.0-20261230223821-7a6664683937 h1:q59dnPhyjK7TPSIGLSnFY9wFMEFzerec23Zb5oYeXPI=
-github.com/faetools/module-render-link v0.0.0-20261230223821-7a6664683937/go.mod h1:TMYedRgijesX1l1G2U9FThuTgOHBVHBFrvcCfEaMc2U=
+github.com/faetools/module-render-link v0.0.0-20261231170310-20dfd5604e67 h1:R87QNfAHloo75jy/S10T367slkRqbOuwAJNV3uk92Bw=
+github.com/faetools/module-render-link v0.0.0-20261231170310-20dfd5604e67/go.mod h1:TMYedRgijesX1l1G2U9FThuTgOHBVHBFrvcCfEaMc2U=
