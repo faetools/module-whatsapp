@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module with a chat bubble that opens a WhatsApp chat with you, with a first message already written.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261231113559-a23c580c06ed",
+	"devtoolVersion": "v0.0.0-20261231171411-6e3309401186",
 	"kind": "hugo",
 	"reviewed": "2026-12-30T22:40:14Z",
 	"tools": {
